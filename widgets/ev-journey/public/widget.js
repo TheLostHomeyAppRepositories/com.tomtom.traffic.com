@@ -21,7 +21,7 @@ function startWidget(Homey) {
   const metricKeys = ['currentSoc', 'requiredDepartureSoc', 'arrivalSoc', 'chargingStops', 'journeyMinutes', 'distanceKm'];
   const errorKeys = {
     EV_WIDGET_DEVICE_NOT_FOUND: 'removed',
-    EV_WIDGET_KEY: 'key',
+    EV_WIDGET_ACCESS: 'key',
     EV_WIDGET_QUOTA: 'quota',
     EV_SOC_STALE: 'staleSoc',
     EV_INPUT_CHANGED: 'changed',

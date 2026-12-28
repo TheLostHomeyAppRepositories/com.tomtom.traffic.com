@@ -156,7 +156,7 @@ test('EV widget POST runs the existing calculation and only exposes safe error c
   h.device.calculate = async () => {
     throw new TrafficError('INVALID_API_KEY');
   };
-  await assert.rejects(api.refreshJourney(h), /^TrafficError: EV_WIDGET_KEY$/);
+  await assert.rejects(api.refreshJourney(h), /^TrafficError: EV_WIDGET_ACCESS$/);
   h.device.calculate = async () => {
     throw new Error('Private address and API key');
   };
